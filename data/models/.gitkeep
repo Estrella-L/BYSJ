@@ -1,0 +1,1 @@
+# 预处理产物落盘位置：data/models/<model_id>/{mesh.stl,centerline.json,segments.json,provenance.json}

@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "producer": "python",
+  "regenerate": "python -m sim.bus.golden",
+  "samples": [
+    {
+      "name": "state_instruments",
+      "file": "state_instruments.msgpack",
+      "type": "state.instruments",
+      "seq": 7,
+      "t_wall_ns": 1700000000000000000,
+      "bytes": 305,
+      "sha256": "b27ed28cc2472cb9b202542cca521618016a91b36421ba6a696fae50004d5f4d"
+    },
+    {
+      "name": "state_contacts",
+      "file": "state_contacts.msgpack",
+      "type": "state.contacts",
+      "seq": 3,
+      "t_wall_ns": 1700000000000000001,
+      "bytes": 178,
+      "sha256": "3f0d0e0e4b17232958b17c5167c902fbae8fac50028c960f2afed5c55d8e531d"
+    },
+    {
+      "name": "state_contacts_empty",
+      "file": "state_contacts_empty.msgpack",
+      "type": "state.contacts",
+      "seq": 4,
+      "t_wall_ns": 1700000000000000002,
+      "bytes": 67,
+      "sha256": "6697b8317f2a92442a602145dafcdadeaf07a2e6ac751ebe3a3c195e0d93eb5b"
+    },
+    {
+      "name": "state_deployment",
+      "file": "state_deployment.msgpack",
+      "type": "state.deployment",
+      "seq": 1,
+      "t_wall_ns": 1700000000000000003,
+      "bytes": 170,
+      "sha256": "2d8d5b1301a640a5b8bdc0b0a8ab7f53e8021adb67c12d4615cd29a24f6e8db9"
+    },
+    {
+      "name": "diag_simulation",
+      "file": "diag_simulation.msgpack",
+      "type": "diag.simulation",
+      "seq": 99,
+      "t_wall_ns": 1700000000000000004,
+      "bytes": 185,
+      "sha256": "4a0588dd976862230869ca11d83fee1d1898189bce4691f4a65024260bcda986"
+    },
+    {
+      "name": "diag_alert",
+      "file": "diag_alert.msgpack",
+      "type": "diag.alert",
+      "seq": 2,
+      "t_wall_ns": 1700000000000000005,
+      "bytes": 198,
+      "sha256": "2fa6fd9b8624648c2cbaf347004fea7bb4fbf60a8862ad6748943b2c17c2d355"
+    },
+    {
+      "name": "session_state",
+      "file": "session_state.msgpack",
+      "type": "session.state",
+      "seq": 11,
+      "t_wall_ns": 1700000000000000006,
+      "bytes": 329,
+      "sha256": "ddc6c64e26f225a12d8f2e5f765b207ff8fa91b42b0d65b450d9826d1a7ea6db"
+    },
+    {
+      "name": "session_summary",
+      "file": "session_summary.msgpack",
+      "type": "session.summary",
+      "seq": 1,
+      "t_wall_ns": 1700000000000000007,
+      "bytes": 513,
+      "sha256": "306e42e4a1f4e7aa7aee5c297c774c2fe51081c7165069cf6609dac164b9be93"
+    },
+    {
+      "name": "command_insertion",
+      "file": "command_insertion.msgpack",
+      "type": "insertion",
+      "seq": 5,
+      "t_wall_ns": 1700000000000000008,
+      "bytes": 139,
+      "sha256": "454e5585ec1fce36346c257a98cea92e3f814554fa25eb1f425b74d8dc990af3"
+    },
+    {
+      "name": "command_deployment",
+      "file": "command_deployment.msgpack",
+      "type": "deployment",
+      "seq": 0,
+      "t_wall_ns": 1700000000000000009,
+      "bytes": 131,
+      "sha256": "d224937d5cf8628bbd789b411a84e352aba4745202ebd7ada760626c2f36fa27"
+    },
+    {
+      "name": "command_fluoroscopy",
+      "file": "command_fluoroscopy.msgpack",
+      "type": "fluoroscopy",
+      "seq": 6,
+      "t_wall_ns": 1700000000000000010,
+      "bytes": 63,
+      "sha256": "de23459aa02750523b2082aad3bcdcba3d4d791d280d208316324a8dc6977e51"
+    },
+    {
+      "name": "command_contrast",
+      "file": "command_contrast.msgpack",
+      "type": "contrast",
+      "seq": 7,
+      "t_wall_ns": 1700000000000000011,
+      "bytes": 70,
+      "sha256": "6120675b644e6cc63035238fdd81f639d7774b91297a74b87b6bc56c2468ff42"
+    },
+    {
+      "name": "command_session",
+      "file": "command_session.msgpack",
+      "type": "session",
+      "seq": 8,
+      "t_wall_ns": 1700000000000000012,
+      "bytes": 115,
+      "sha256": "a4fc3c2d4861b9229e9b7f447d09bf885c96920aca8f36b6243c163b4114be87"
+    },
+    {
+      "name": "command_recovery",
+      "file": "command_recovery.msgpack",
+      "type": "recovery",
+      "seq": 9,
+      "t_wall_ns": 1700000000000000013,
+      "bytes": 75,
+      "sha256": "1393742ad01b93eb5b768248c1192eb170d6a19ff67a5a6d7c1ccb3bf5fbe2d1"
+    }
+  ]
+}

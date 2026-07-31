@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cerebro-vr-simulator"
+version = "0.1.0"
+description = "Cerebrovascular Intervention VR Simulator —— 仅供教学与研究，不能替代真实临床训练与临床决策"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "pyyaml>=6.0",
+    "msgpack>=1.0.5",
+    "pyzmq>=25.1",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "hypothesis>=6.88",
+]
+preprocess = [
+    "trimesh>=4.0",
+    "vtk>=9.2",
+]
+
+[project.scripts]
+cerebro-preprocess = "sim.cli.preprocess:main"
+cerebro-sim = "sim.cli.run_sim:main"
+cerebro-batch = "sim.cli.batch:main"
+cerebro-export = "sim.cli.export:main"
+
+[tool.setuptools]
+packages = [
+    "sim",
+    "sim.bus",
+    "sim.core",
+    "sim.core.instruments",
+    "sim.assessment",
+    "sim.preprocess",
+    "sim.haptics",
+    "sim.cli",
+    "launcher",
+]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra --strict-markers"
+markers = [
+    "property: Hypothesis 属性测试，对应 design.md 的 Correctness Property 编号",
+    "integration: 需要真实 ZMQ 端口或子进程的集成测试",
+    "sofa: 需要 SofaPython3 与 BeamAdapter 的冒烟/夜间测试",
+    "slow: 长耗时测试（性能基准、SofaBackend 迭代）",
+]

@@ -1,0 +1,8 @@
+{
+  "declared_public": true,
+  "generator": "sim.preprocess.samples",
+  "license": "CC0-1.0",
+  "mimics_dataset": "CADA",
+  "notes": "合成管腔样例，几何模仿 CADA 数据集的主动脉弓—ICA—MCA 走向；由脚本生成，非真实人体扫描数据",
+  "source": "synthetic"
+}

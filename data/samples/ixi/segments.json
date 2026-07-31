@@ -1,0 +1,22 @@
+{
+  "centerline_available": true,
+  "model_id": "ixi_sample_001",
+  "segments": [
+    {
+      "label": "ICA_left",
+      "parent": null,
+      "sample_range": [
+        0,
+        4
+      ]
+    },
+    {
+      "label": "MCA_M1_left",
+      "parent": "ICA_left",
+      "sample_range": [
+        5,
+        8
+      ]
+    }
+  ]
+}

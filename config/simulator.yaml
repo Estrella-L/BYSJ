@@ -1,0 +1,59 @@
+# Cerebrovascular Intervention VR Simulator —— 唯一运行时配置（Req 18.5）
+# 单位制：长度 mm、力 N、时间 s、应力 MPa（见 sim/core/units.py）
+# 本系统仅供教学与研究，不能替代真实临床训练与临床决策。
+
+runtime_mode: desktop            # desktop | vr；缺省即 desktop（Req 7.3、18.6）
+input_source: keyboard_mouse     # keyboard_mouse | vr_controller | touch_haptic；缺省即 keyboard_mouse（Req 16.3）
+
+bus:
+  host: 127.0.0.1
+  pub_port: 5555
+  pull_port: 5556
+
+physics:
+  target_hz: 60
+  max_skip_ticks: 1
+  snapshot_interval_s: 1.0
+  divergence_speed_m_s: 5.0
+
+assessment:
+  database_path: data/sessions.db
+  backup_dir: data/backup
+  contrast_ml_per_injection: 5.0
+
+haptics:
+  enabled: false
+  max_force_n: 3.0
+  update_hz: 1000
+
+mouse:
+  wheel_step_mm: 1.0
+  drag_advance_mm_per_px: 0.2
+  drag_rotate_deg_per_px: 0.5
+
+deadzone:
+  dz_mm: 0.1
+  dtheta_deg: 1.0
+
+dsa:
+  mu_lumen: 0.02
+  mu_metal: 0.35
+  background_brightness: 0.92
+  contrast_decay_s: 3.0
+
+bindings:
+  select_instrument:
+    "1": gw_1
+    "2": cath_1
+  toggle_fluoroscopy: F2
+  inject_contrast: C
+  deployment_trigger: Space
+  session_start_stop: F5
+  help_overlay: H
+  fit_view: F
+  follow_tip: T
+
+logging:
+  dir: logs
+  sim_prefix: sim
+  client_prefix: client

@@ -1,0 +1,8 @@
+{
+  "declared_public": true,
+  "generator": "sim.preprocess.samples",
+  "license": "CC0-1.0",
+  "mimics_dataset": "INTRA",
+  "notes": "合成管腔样例，几何模仿 IntrA 数据集的颅内动脉段；由脚本生成，非真实人体扫描数据",
+  "source": "synthetic"
+}

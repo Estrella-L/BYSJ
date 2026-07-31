@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 表现层与交互层的纯逻辑库：输入归一化、绑定解析、模式解析、插值、取景、消息 schema。
+       目标框架固定为 netstandard2.1 以便被 Unity 2022.3 LTS 直接引用。 -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>CerebroVR.Core</AssemblyName>
+    <RootNamespace>CerebroVR.Core</RootNamespace>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <Description>Cerebrovascular Intervention VR Simulator 纯逻辑库。仅供教学与研究，不能替代真实临床训练与临床决策。</Description>
+  </PropertyGroup>
+
+  <!-- 消息序列化：与 Python 侧 msgpack 共用同一份 map 结构（design.md 跨层：Message_Bus）。
+       2.5.187 同时提供 netstandard2.1 目标，可被 Unity 2022.3 LTS 直接引用。 -->
+  <ItemGroup>
+    <PackageReference Include="MessagePack" Version="2.5.187" />
+  </ItemGroup>
+
+</Project>

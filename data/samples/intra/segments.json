@@ -1,0 +1,22 @@
+{
+  "centerline_available": true,
+  "model_id": "intra_sample_001",
+  "segments": [
+    {
+      "label": "ICA_right",
+      "parent": null,
+      "sample_range": [
+        0,
+        3
+      ]
+    },
+    {
+      "label": "MCA_M1_right",
+      "parent": "ICA_right",
+      "sample_range": [
+        4,
+        8
+      ]
+    }
+  ]
+}

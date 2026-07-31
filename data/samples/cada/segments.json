@@ -1,0 +1,38 @@
+{
+  "centerline_available": true,
+  "model_id": "cada_sample_001",
+  "segments": [
+    {
+      "label": "aortic_arch_entry",
+      "parent": null,
+      "sample_range": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "ICA_left",
+      "parent": "aortic_arch_entry",
+      "sample_range": [
+        3,
+        5
+      ]
+    },
+    {
+      "label": "MCA_M1_left",
+      "parent": "ICA_left",
+      "sample_range": [
+        6,
+        8
+      ]
+    },
+    {
+      "label": "MCA_M2_left",
+      "parent": "MCA_M1_left",
+      "sample_range": [
+        9,
+        10
+      ]
+    }
+  ]
+}

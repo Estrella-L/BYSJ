@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.hypothesis/
+
+# .NET
+bin/
+obj/
+*.user
+
+# Unity
+unity/CerebroVR/Library/
+unity/CerebroVR/Temp/
+unity/CerebroVR/Obj/
+unity/CerebroVR/Build/
+unity/CerebroVR/Logs/
+unity/CerebroVR/UserSettings/
+
+# 运行时产物
+logs/*.jsonl
+reports/
+data/sessions.db
+data/backup/
+data/models/*/
+!data/models/.gitkeep

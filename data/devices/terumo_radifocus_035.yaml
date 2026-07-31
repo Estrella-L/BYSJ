@@ -1,0 +1,15 @@
+# Device_Library 型号：0.035" 亲水涂层导丝（Req 20.4）
+# 单位制：长度 mm、杨氏模量 MPa（= N/mm²），见 sim/core/units.py
+# 本系统仅供教学与研究，不能替代真实临床训练与临床决策。
+device_id: terumo_radifocus_035
+instrument_type: guidewire          # 枚举见 sim/bus/schema.py INSTRUMENT_TYPES
+geometry_spec:
+  length_mm: 1500.0
+  outer_diameter_mm: 0.89           # 0.035 英寸
+  num_edges: 40                     # 出厂默认值满足 Baseline_Hardware 帧率下限（Req 14.3）
+material_spec:
+  young_modulus_mpa: 1.7e+5         # 不锈钢芯丝约 170 GPa
+  poisson_ratio: 0.3
+  torsion_stiffness: 1.0e+3
+default_behavior:
+  supports_deployment: []           # 导丝无高阶释放动作（Req 20.6 的取值域）

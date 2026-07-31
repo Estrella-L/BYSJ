@@ -1,0 +1,16 @@
+# Device_Library 型号：通用 5F 诊断导管（Req 20.4）
+# 单位制：长度 mm、杨氏模量 MPa（= N/mm²），见 sim/core/units.py
+# 本系统仅供教学与研究，不能替代真实临床训练与临床决策。
+device_id: generic_5f_catheter
+instrument_type: catheter           # 枚举见 sim/bus/schema.py INSTRUMENT_TYPES
+geometry_spec:
+  length_mm: 1000.0
+  outer_diameter_mm: 1.67           # 5F = 5/3 mm
+  inner_diameter_mm: 1.35           # 可选字段，原样保留供后续同轴间隙建模
+  num_edges: 30                     # 出厂默认值满足 Baseline_Hardware 帧率下限（Req 14.3）
+material_spec:
+  young_modulus_mpa: 7.0e+2         # 编织增强聚酰胺管身约 0.7 GPa
+  poisson_ratio: 0.4
+  torsion_stiffness: 1.0e+2
+default_behavior:
+  supports_deployment: []           # 导管无高阶释放动作（Req 20.6 的取值域）

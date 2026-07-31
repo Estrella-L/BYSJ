@@ -1,0 +1,20 @@
+# 内置任务脚本：主动脉弓入路 → 左侧 MCA M1 段超选（Req 11.1、11.2）
+# 单位制：时间 s、长度 mm，见 sim/core/units.py
+# 本系统仅供教学与研究，不能替代真实临床训练与临床决策。
+task_id: MCA_M1_cannulation
+vessel_model: cada_001
+start_position: aortic_arch_entry
+target: MCA_M1_left
+time_limit_s: 300.0
+metrics:
+  - procedure_time: { weight: 0.3 }
+  - wall_contact_events: { weight: 0.4 }
+  - path_length_ratio: { weight: 0.3 }
+instruments:                        # 可选；缺省取 Device_Library 默认导丝 + 导管
+  - device_id: terumo_radifocus_035
+    instrument_id: gw_1
+    attached_parent: cath_1
+  - device_id: generic_5f_catheter
+    instrument_id: cath_1
+required_deployment: null           # 可选：{ instrument_id, deployment_kind, tolerance }（Req 20.8）
+metrics_extensions: null            # 可选：本版本仅保留结构定义（Req 20.12）
